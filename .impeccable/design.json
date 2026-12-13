@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T15:39:00+00:00",
+  "title": "Design System: SpaceScope",
+  "extensions": {
+    "colorMeta": {
+      "page": { "role": "neutral", "displayName": "Graphite", "canonical": "#151914", "tonalRamp": ["oklch(15% 0.011 139.4)", "oklch(26.4% 0.011 139.4)", "oklch(37.9% 0.011 139.4)", "oklch(49.3% 0.011 139.4)", "oklch(60.7% 0.011 139.4)", "oklch(72.1% 0.011 139.4)", "oklch(83.6% 0.011 139.4)", "oklch(95% 0.011 139.4)"] },
+      "page-deep": { "role": "neutral", "displayName": "Deep Graphite", "canonical": "#10130f", "tonalRamp": ["oklch(15% 0.009 137.9)", "oklch(26.4% 0.009 137.9)", "oklch(37.9% 0.009 137.9)", "oklch(49.3% 0.009 137.9)", "oklch(60.7% 0.009 137.9)", "oklch(72.1% 0.009 137.9)", "oklch(83.6% 0.009 137.9)", "oklch(95% 0.009 137.9)"] },
+      "panel": { "role": "surface", "displayName": "Panel", "canonical": "#1d221c", "tonalRamp": ["oklch(15% 0.013 140.4)", "oklch(26.4% 0.013 140.4)", "oklch(37.9% 0.013 140.4)", "oklch(49.3% 0.013 140.4)", "oklch(60.7% 0.013 140.4)", "oklch(72.1% 0.013 140.4)", "oklch(83.6% 0.013 140.4)", "oklch(95% 0.013 140.4)"] },
+      "panel-raised": { "role": "surface", "displayName": "Raised Panel", "canonical": "#242a23", "tonalRamp": ["oklch(15% 0.015 141.2)", "oklch(26.4% 0.015 141.2)", "oklch(37.9% 0.015 141.2)", "oklch(49.3% 0.015 141.2)", "oklch(60.7% 0.015 141.2)", "oklch(72.1% 0.015 141.2)", "oklch(83.6% 0.015 141.2)", "oklch(95% 0.015 141.2)"] },
+      "panel-soft": { "role": "surface", "displayName": "Soft Panel", "canonical": "#20261f", "tonalRamp": ["oklch(15% 0.015 141.1)", "oklch(26.4% 0.015 141.1)", "oklch(37.9% 0.015 141.1)", "oklch(49.3% 0.015 141.1)", "oklch(60.7% 0.015 141.1)", "oklch(72.1% 0.015 141.1)", "oklch(83.6% 0.015 141.1)", "oklch(95% 0.015 141.1)"] },
+      "line": { "role": "border", "displayName": "Line", "canonical": "#333b31", "tonalRamp": ["oklch(15% 0.020 139.4)", "oklch(26.4% 0.020 139.4)", "oklch(37.9% 0.020 139.4)", "oklch(49.3% 0.020 139.4)", "oklch(60.7% 0.020 139.4)", "oklch(72.1% 0.020 139.4)", "oklch(83.6% 0.020 139.4)", "oklch(95% 0.020 139.4)"] },
+      "line-strong": { "role": "border", "displayName": "Strong Line", "canonical": "#465044", "tonalRamp": ["oklch(15% 0.023 140.4)", "oklch(26.4% 0.023 140.4)", "oklch(37.9% 0.023 140.4)", "oklch(49.3% 0.023 140.4)", "oklch(60.7% 0.023 140.4)", "oklch(72.1% 0.023 140.4)", "oklch(83.6% 0.023 140.4)", "oklch(95% 0.023 140.4)"] },
+      "text": { "role": "text", "displayName": "Primary Text", "canonical": "#f0f3e8", "tonalRamp": ["oklch(15% 0.015 119.1)", "oklch(26.4% 0.015 119.1)", "oklch(37.9% 0.015 119.1)", "oklch(49.3% 0.015 119.1)", "oklch(60.7% 0.015 119.1)", "oklch(72.1% 0.015 119.1)", "oklch(83.6% 0.015 119.1)", "oklch(95% 0.015 119.1)"] },
+      "muted": { "role": "text", "displayName": "Muted Text", "canonical": "#bec7b6", "tonalRamp": ["oklch(15% 0.025 129.9)", "oklch(26.4% 0.025 129.9)", "oklch(37.9% 0.025 129.9)", "oklch(49.3% 0.025 129.9)", "oklch(60.7% 0.025 129.9)", "oklch(72.1% 0.025 129.9)", "oklch(83.6% 0.025 129.9)", "oklch(95% 0.025 129.9)"] },
+      "quiet": { "role": "text", "displayName": "Quiet Text", "canonical": "#99a58f", "tonalRamp": ["oklch(15% 0.034 130.7)", "oklch(26.4% 0.034 130.7)", "oklch(37.9% 0.034 130.7)", "oklch(49.3% 0.034 130.7)", "oklch(60.7% 0.034 130.7)", "oklch(72.1% 0.034 130.7)", "oklch(83.6% 0.034 130.7)", "oklch(95% 0.034 130.7)"] },
+      "lime": { "role": "primary", "displayName": "Signal Lime", "canonical": "#d0f078", "tonalRamp": ["oklch(15% 0.036 121.8)", "oklch(26.4% 0.064 121.8)", "oklch(37.9% 0.092 121.8)", "oklch(49.3% 0.119 121.8)", "oklch(60.7% 0.147 121.8)", "oklch(72.1% 0.151 121.8)", "oklch(83.6% 0.151 121.8)", "oklch(95% 0.151 121.8)"] },
+      "lime-strong": { "role": "primary", "displayName": "Deep Signal Lime", "canonical": "#c1e95c", "tonalRamp": ["oklch(15% 0.037 123.4)", "oklch(26.4% 0.065 123.4)", "oklch(37.9% 0.093 123.4)", "oklch(49.3% 0.121 123.4)", "oklch(60.7% 0.150 123.4)", "oklch(72.1% 0.172 123.4)", "oklch(83.6% 0.172 123.4)", "oklch(95% 0.147 123.4)"] },
+      "lime-ink": { "role": "text", "displayName": "Lime Ink", "canonical": "#1a2112", "tonalRamp": ["oklch(15% 0.029 128.8)", "oklch(26.4% 0.029 128.8)", "oklch(37.9% 0.029 128.8)", "oklch(49.3% 0.029 128.8)", "oklch(60.7% 0.029 128.8)", "oklch(72.1% 0.029 128.8)", "oklch(83.6% 0.029 128.8)", "oklch(95% 0.029 128.8)"] },
+      "mint": { "role": "secondary", "displayName": "Soft Mint", "canonical": "#83c9b0", "tonalRamp": ["oklch(15% 0.030 169.7)", "oklch(26.4% 0.052 169.7)", "oklch(37.9% 0.075 169.7)", "oklch(49.3% 0.080 169.7)", "oklch(60.7% 0.080 169.7)", "oklch(72.1% 0.080 169.7)", "oklch(83.6% 0.080 169.7)", "oklch(95% 0.073 169.7)"] },
+      "blue": { "role": "secondary", "displayName": "Air Blue", "canonical": "#a4c5dc", "tonalRamp": ["oklch(15% 0.034 238.6)", "oklch(26.4% 0.048 238.6)", "oklch(37.9% 0.048 238.6)", "oklch(49.3% 0.048 238.6)", "oklch(60.7% 0.048 238.6)", "oklch(72.1% 0.048 238.6)", "oklch(83.6% 0.048 238.6)", "oklch(95% 0.027 238.6)"] },
+      "amber": { "role": "tertiary", "displayName": "Warm Amber", "canonical": "#ecc66f", "tonalRamp": ["oklch(15% 0.031 86.3)", "oklch(26.4% 0.054 86.3)", "oklch(37.9% 0.078 86.3)", "oklch(49.3% 0.101 86.3)", "oklch(60.7% 0.115 86.3)", "oklch(72.1% 0.115 86.3)", "oklch(83.6% 0.115 86.3)", "oklch(95% 0.055 86.3)"] },
+      "red": { "role": "status", "displayName": "Soft Coral", "canonical": "#f08e81", "tonalRamp": ["oklch(15% 0.061 28.3)", "oklch(26.4% 0.108 28.3)", "oklch(37.9% 0.121 28.3)", "oklch(49.3% 0.121 28.3)", "oklch(60.7% 0.121 28.3)", "oklch(72.1% 0.121 28.3)", "oklch(83.6% 0.091 28.3)", "oklch(95% 0.025 28.3)"] },
+      "danger": { "role": "status", "displayName": "Destructive Coral", "canonical": "#e47f73", "tonalRamp": ["oklch(15% 0.061 27.8)", "oklch(26.4% 0.108 27.8)", "oklch(37.9% 0.127 27.8)", "oklch(49.3% 0.127 27.8)", "oklch(60.7% 0.127 27.8)", "oklch(72.1% 0.127 27.8)", "oklch(83.6% 0.091 27.8)", "oklch(95% 0.025 27.8)"] },
+      "category-0": { "role": "data-category", "displayName": "Category 0 - Lime", "canonical": "#d0f078", "tonalRamp": ["oklch(15% 0.036 121.8)", "oklch(26.4% 0.064 121.8)", "oklch(37.9% 0.092 121.8)", "oklch(49.3% 0.119 121.8)", "oklch(60.7% 0.147 121.8)", "oklch(72.1% 0.151 121.8)", "oklch(83.6% 0.151 121.8)", "oklch(95% 0.151 121.8)"] },
+      "category-1": { "role": "data-category", "displayName": "Category 1 - Mint", "canonical": "#83c9b0", "tonalRamp": ["oklch(15% 0.030 169.7)", "oklch(26.4% 0.052 169.7)", "oklch(37.9% 0.075 169.7)", "oklch(49.3% 0.080 169.7)", "oklch(60.7% 0.080 169.7)", "oklch(72.1% 0.080 169.7)", "oklch(83.6% 0.080 169.7)", "oklch(95% 0.073 169.7)"] },
+      "category-2": { "role": "data-category", "displayName": "Category 2 - Blue", "canonical": "#a4c5dc", "tonalRamp": ["oklch(15% 0.034 238.6)", "oklch(26.4% 0.048 238.6)", "oklch(37.9% 0.048 238.6)", "oklch(49.3% 0.048 238.6)", "oklch(60.7% 0.048 238.6)", "oklch(72.1% 0.048 238.6)", "oklch(83.6% 0.048 238.6)", "oklch(95% 0.027 238.6)"] },
+      "category-3": { "role": "data-category", "displayName": "Category 3 - Yellow", "canonical": "#e8c66c", "tonalRamp": ["oklch(15% 0.031 89.1)", "oklch(26.4% 0.054 89.1)", "oklch(37.9% 0.077 89.1)", "oklch(49.3% 0.101 89.1)", "oklch(60.7% 0.116 89.1)", "oklch(72.1% 0.116 89.1)", "oklch(83.6% 0.116 89.1)", "oklch(95% 0.061 89.1)"] },
+      "category-4": { "role": "data-category", "displayName": "Category 4 - Orange", "canonical": "#ee9e77", "tonalRamp": ["oklch(15% 0.042 46.6)", "oklch(26.4% 0.073 46.6)", "oklch(37.9% 0.105 46.6)", "oklch(49.3% 0.110 46.6)", "oklch(60.7% 0.110 46.6)", "oklch(72.1% 0.110 46.6)", "oklch(83.6% 0.098 46.6)", "oklch(95% 0.027 46.6)"] },
+      "category-5": { "role": "data-category", "displayName": "Category 5 - Lavender", "canonical": "#c3a9dc", "tonalRamp": ["oklch(15% 0.077 307.8)", "oklch(26.4% 0.077 307.8)", "oklch(37.9% 0.077 307.8)", "oklch(49.3% 0.077 307.8)", "oklch(60.7% 0.077 307.8)", "oklch(72.1% 0.077 307.8)", "oklch(83.6% 0.077 307.8)", "oklch(95% 0.031 307.8)"] },
+      "category-6": { "role": "data-category", "displayName": "Category 6 - Sage", "canonical": "#85b7a4", "tonalRamp": ["oklch(15% 0.030 169.2)", "oklch(26.4% 0.053 169.2)", "oklch(37.9% 0.060 169.2)", "oklch(49.3% 0.060 169.2)", "oklch(60.7% 0.060 169.2)", "oklch(72.1% 0.060 169.2)", "oklch(83.6% 0.060 169.2)", "oklch(95% 0.060 169.2)"] },
+      "category-7": { "role": "data-category", "displayName": "Category 7 - Rose", "canonical": "#e699a0", "tonalRamp": ["oklch(15% 0.060 13.5)", "oklch(26.4% 0.093 13.5)", "oklch(37.9% 0.093 13.5)", "oklch(49.3% 0.093 13.5)", "oklch(60.7% 0.093 13.5)", "oklch(72.1% 0.093 13.5)", "oklch(83.6% 0.092 13.5)", "oklch(95% 0.025 13.5)"] },
+      "category-8": { "role": "data-category", "displayName": "Category 8 - Pale Sage", "canonical": "#a9b5a2", "tonalRamp": ["oklch(15% 0.030 133.8)", "oklch(26.4% 0.030 133.8)", "oklch(37.9% 0.030 133.8)", "oklch(49.3% 0.030 133.8)", "oklch(60.7% 0.030 133.8)", "oklch(72.1% 0.030 133.8)", "oklch(83.6% 0.030 133.8)", "oklch(95% 0.030 133.8)"] },
+      "category-9": { "role": "data-category", "displayName": "Category 9 - Gray Sage", "canonical": "#7d8977", "tonalRamp": ["oklch(15% 0.030 135.1)", "oklch(26.4% 0.030 135.1)", "oklch(37.9% 0.030 135.1)", "oklch(49.3% 0.030 135.1)", "oklch(60.7% 0.030 135.1)", "oklch(72.1% 0.030 135.1)", "oklch(83.6% 0.030 135.1)", "oklch(95% 0.030 135.1)"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Landing-page promise and headline." },
+      "heading": { "displayName": "Heading", "purpose": "Scan setup and major page introductions." },
+      "body": { "displayName": "Body", "purpose": "Default product-interface copy." },
+      "label": { "displayName": "Label", "purpose": "Compact statuses, section labels, and scan metadata." },
+      "code": { "displayName": "Technical Value", "purpose": "Paths and technical identifiers." }
+    },
+    "shadows": [
+      { "name": "focal-surface", "value": "0 18px 45px -26px rgba(0, 0, 0, .8)", "purpose": "Landing illustration and scan setup panel." },
+      { "name": "floating-note", "value": "0 12px 25px -14px #000", "purpose": "Small annotation floating over an illustration." }
+    ],
+    "motion": [
+      { "name": "state-transition", "value": "160ms ease", "purpose": "Button and control surface, border, and color changes." },
+      { "name": "scan-orbit", "value": "linear 5s–12s; pause or simplify under prefers-reduced-motion", "purpose": "Slow orbital scan visualization; subordinate to progress status." },
+      { "name": "drawer", "value": "220ms cubic-bezier(.2, .8, .2, 1)", "purpose": "Mobile sidebar entrance and exit." }
+    ],
+    "breakpoints": [
+      { "name": "mobile", "value": "560px" },
+      { "name": "tablet", "value": "780px" },
+      { "name": "compact-desktop", "value": "1040px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "High-priority action, such as starting a scan.",
+      "html": "<button class=\"ds-button-primary\" type=\"button\">Start a scan</button>",
+      "css": ".ds-button-primary { display: inline-flex; min-height: 42px; align-items: center; justify-content: center; padding: 0 16px; border: 1px solid transparent; border-radius: 10px; background: var(--lime); color: var(--lime-ink); font: 750 13px/1 'Manrope Variable', 'Segoe UI', sans-serif; transition: background .16s ease, transform .16s ease; } .ds-button-primary:hover { background: #ddf895; transform: translateY(-1px); } .ds-button-primary:active { transform: translateY(0); } .ds-button-primary:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "A lower-emphasis action on a raised graphite surface.",
+      "html": "<button class=\"ds-button-secondary\" type=\"button\">View details</button>",
+      "css": ".ds-button-secondary { display: inline-flex; min-height: 42px; align-items: center; justify-content: center; padding: 0 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel-raised); color: var(--text); font: 750 13px/1 'Manrope Variable', 'Segoe UI', sans-serif; transition: background .16s ease, border-color .16s ease, transform .16s ease; } .ds-button-secondary:hover { border-color: var(--line-strong); background: #2b322a; transform: translateY(-1px); } .ds-button-secondary:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; }"
+    },
+    {
+      "name": "Path Input",
+      "kind": "input",
+      "refersTo": "field-path",
+      "description": "Local folder or disk path entry.",
+      "html": "<label class=\"ds-field-label\" for=\"ds-path\">Folder to scan</label><input class=\"ds-path-input\" id=\"ds-path\" value=\"C:\\\\Users\\\\Alex\\\\Documents\" />",
+      "css": ".ds-field-label { display: block; margin: 0 0 7px; color: var(--muted); font: 750 11px/1.4 'Manrope Variable', 'Segoe UI', sans-serif; } .ds-path-input { width: 100%; height: 46px; padding: 0 13px; border: 1px solid var(--line-strong); border-radius: 9px; outline: none; background: var(--page-deep); color: var(--text); font: 12px/1.5 'Cascadia Code', 'SFMono-Regular', Consolas, monospace; } .ds-path-input:focus { border-color: var(--lime); box-shadow: 0 0 0 3px #9fbf5033; } .ds-path-input:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; }"
+    },
+    {
+      "name": "Local Privacy Chip",
+      "kind": "chip",
+      "refersTo": "chip-local",
+      "description": "A compact, labeled local-processing or privacy assurance.",
+      "html": "<span class=\"ds-local-chip\"><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M8 1.5 13 3.4v4.1c0 3.1-2 5.5-5 7-3-1.5-5-3.9-5-7V3.4L8 1.5Z\"/><path d=\"m5.7 7.8 1.5 1.5 3.2-3.4\"/></svg>Scans stay on this computer</span>",
+      "css": ".ds-local-chip { display: inline-flex; min-height: 30px; align-items: center; gap: 8px; padding: 7px 10px; border: 1px solid #48543a; border-radius: 999px; background: #21281e; color: #d9e7c7; font: 650 12px/1.3 'Manrope Variable', 'Segoe UI', sans-serif; } .ds-local-chip svg { width: 15px; height: 15px; fill: none; stroke: var(--lime); stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.5; }"
+    },
+    {
+      "name": "Dashboard Navigation Item",
+      "kind": "nav",
+      "refersTo": "navigation-active",
+      "description": "Current view in the storage dashboard sidebar.",
+      "html": "<a class=\"ds-nav-item ds-nav-item-active\" href=\"#overview\" aria-current=\"page\"><svg viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path d=\"M3 4h14v12H3zM3 8h14M8 8v8\"/></svg><span>Overview</span></a>",
+      "css": ".ds-nav-item { display: flex; min-height: 39px; align-items: center; gap: 11px; padding: 0 10px; border: 1px solid transparent; border-radius: 8px; color: #b6c0b1; font: 650 11px/1.4 'Manrope Variable', 'Segoe UI', sans-serif; text-decoration: none; transition: background .12s, color .12s, border-color .12s; } .ds-nav-item svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.6; } .ds-nav-item:hover { background: #232a21; color: var(--text); } .ds-nav-item:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; } .ds-nav-item-active { border-color: #3d4b32; background: #293323; color: var(--lime); }"
+    },
+    {
+      "name": "Dashboard Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Flat bordered container for related scan results.",
+      "html": "<article class=\"ds-card\"><h3>Largest folders</h3><p>Biggest parts of this scan.</p><strong>Documents · 12.4 GB</strong></article>",
+      "css": ".ds-card { padding: 19px 20px; border: 1px solid #364034; border-radius: 12px; background: var(--panel); color: var(--text); font: 400 14px/1.6 'Manrope Variable', 'Segoe UI', sans-serif; } .ds-card h3 { margin: 0; font-size: 13px; font-weight: 740; letter-spacing: -.02em; } .ds-card p { margin: 3px 0 14px; color: var(--quiet); font-size: 9px; } .ds-card strong { font-size: 12px; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Storage Category Block",
+      "kind": "custom",
+      "refersTo": "category-block",
+      "description": "Interactive file-type block whose area and accent represent storage volume.",
+      "html": "<button class=\"ds-category-block\" type=\"button\"><svg viewBox=\"0 0 32 32\" aria-hidden=\"true\"><path d=\"M5 8h22v16H5zM5 13h8v11M17 8v7h10\"/></svg><span><b>Projects</b><small>18.6 GB</small></span><small class=\"ds-category-share\">34%</small></button>",
+      "css": ".ds-category-block { position: relative; display: flex; min-width: 112px; min-height: 112px; flex-direction: column; align-items: flex-start; justify-content: space-between; padding: 12px; border: 1px solid #768957; border-radius: 9px; background: #37442b; color: var(--text); text-align: left; transition: filter .14s, transform .14s; } .ds-category-block:hover { filter: brightness(1.13); transform: translateY(-2px); } .ds-category-block:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; } .ds-category-block svg { width: 32px; height: 32px; fill: none; stroke: var(--lime); stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.5; } .ds-category-block b, .ds-category-block small { display: block; } .ds-category-block b { font-size: 10px; } .ds-category-block small { margin-top: 2px; color: #cad3c4; font-size: 9px; } .ds-category-block .ds-category-share { position: absolute; top: 12px; right: 12px; margin: 0; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Storage Scout Question",
+      "kind": "custom",
+      "refersTo": "card",
+      "description": "A secondary, optional practice-data activity while a scan runs.",
+      "html": "<section class=\"ds-quest\"><header><b>Storage scout</b><span>1 / 3</span></header><div><h3>Which item is usually safe to regenerate?</h3><button type=\"button\">A cache folder</button><button type=\"button\">A project source file</button></div></section>",
+      "css": ".ds-quest { overflow: hidden; border: 1px solid #404a3b; border-radius: 13px; background: var(--panel); color: var(--text); font: 400 12px/1.6 'Manrope Variable', 'Segoe UI', sans-serif; } .ds-quest header { display: flex; align-items: center; justify-content: space-between; padding: 12px 16px; border-bottom: 1px solid #353d33; } .ds-quest header span { color: var(--lime); font-size: 9px; font-weight: 800; letter-spacing: .08em; } .ds-quest > div { display: grid; gap: 7px; padding: 16px; } .ds-quest h3 { margin: 0 0 7px; font-size: 13px; line-height: 1.5; } .ds-quest button { min-height: 39px; padding: 7px 9px; border: 1px solid #414a3d; border-radius: 8px; background: #222821; color: var(--muted); text-align: left; font: inherit; } .ds-quest button:hover { border-color: #738650; color: var(--text); } .ds-quest button:focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Private Storage Observatory",
+    "overview": "SpaceScope should feel like a precise instrument for making a computer's storage legible: quiet graphite surfaces provide the working field, while signal lime marks the important path through a scan, a finding, or a next action. The visual voice is modern and product-focused, not a generic neon terminal; clarity and trust take precedence over spectacle.\n\nThe interface supports two related modes. The landing page persuades with a spacious headline and a clear local-privacy promise. Scan setup and results shift to a denser operating layout, where compact labels, aligned numbers, file-type artwork, and a persistent sidebar help people inspect data without losing context. Scanning is communicated with restrained orbital motion; the wait activity remains secondary to scan status.",
+    "keyCharacteristics": [
+      "Graphite, subtly green-tinted surfaces with thin, low-contrast borders.",
+      "Signal lime reserved for primary actions, active navigation, progress, and positive emphasis.",
+      "Manrope for interface hierarchy; monospace for paths and technical values.",
+      "Data categories use a coordinated, muted accent palette rather than competing with the primary lime.",
+      "Local processing and deliberate cleanup are visible product cues, not decorative claims."
+    ],
+    "rules": [
+      { "name": "The Signal Rule", "body": "Lime identifies the current action or state; it is not a background wash. Keep large areas of the interface graphite.", "section": "colors" },
+      { "name": "The Data Color Rule", "body": "The ten category-* tokens are for file-type and chart representation. Preserve their order and distinctions; do not reuse them as arbitrary UI status colors.", "section": "colors" },
+      { "name": "The Scale Rule", "body": "Reserve the largest type for the landing-page promise and key storage totals. Dashboard labels stay compact, but must remain readable and never carry essential meaning by color or tiny uppercase text alone.", "section": "typography" },
+      { "name": "The Layering Rule", "body": "Establish ordinary hierarchy with tone and borders; reserve shadows for surfaces that genuinely float above their surroundings.", "section": "elevation" }
+    ],
+    "dos": [
+      "**Do** keep the graphite-and-signal-lime palette and preserve the semantic roles of its tokens.",
+      "**Do** present the local-only promise where users make a scan decision and review findings.",
+      "**Do** use direct labels, tabular figures, and the ten category colors to make storage data scannable.",
+      "**Do** keep the dashboard dense but structured with consistent alignment, quiet separators, and responsive reflow.",
+      "**Do** show keyboard focus, readable disabled/error states, and reduced-motion behavior.",
+      "**Do** explain cleanup safety and destructive actions in plain language."
+    ],
+    "donts": [
+      "**Don't** use lime as a large decorative background or introduce a second competing primary accent.",
+      "**Don't** repurpose category colors as generic status colors or rely on color alone to communicate meaning.",
+      "**Don't** use bright white borders, heavy shadows on every card, or excessive nested containers.",
+      "**Don't** make scan animation more prominent than scan status or block the waiting experience with the mini-game.",
+      "**Don't** imply that file data leaves the local machine or that cleanup is risk-free.",
+      "**Don't** make critical labels or controls too small to read on mobile."
+    ]
+  }
+}

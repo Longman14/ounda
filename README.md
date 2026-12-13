@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SpaceScope
 
-## Getting Started
+Find what is using your disk, understand it, and choose what to clear. SpaceScope runs
+as a local web app on `127.0.0.1`; scan results stay on your computer and are never uploaded.
 
-First, run the development server:
+## Run it
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+1. Install Node.js 18.18 or later.
+2. In this folder, install the frontend dependencies and build the Next.js static export:
+   ```sh
+   npm install
+   npm run build
+   ```
+3. Start SpaceScope:
+   ```sh
+   npm start
+   ```
+   Your browser opens at `http://127.0.0.1:4577`.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Options: `node server.js --root <folder>`, `--port 4577`, and `--no-open`.
+The existing Node.js server serves the built Next.js frontend and provides the local scan API.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+For a complete picture of the whole disk:
+- macOS: give Terminal Full Disk Access (System Settings > Privacy & Security).
+- Windows: run the terminal as Administrator.
+- Linux: run with sudo, or scan your home folder.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## What you get
 
-## Learn More
+- Overview: drive usage, file-type breakdown, and the biggest folders and files.
+- Explorer: clickable treemap and table to drill into folders.
+- Largest files: filter by type, size, age, or name.
+- Space hogs: find caches, `node_modules`, build folders, Trash, Xcode data, and more.
+- Duplicates: files verified identical byte-for-byte.
 
-To learn more about Next.js, take a look at the following resources:
+## Deleting safely
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- By default, items move to Trash / Recycle Bin. Permanent deletion requires typing `DELETE`.
+- Caches and Trash contents are cleared permanently; sending them to Trash would not help.
+- Protected locations include your home folder, Documents/Desktop/Pictures themselves,
+  system folders, `~/.ssh`, drive roots, and anything outside the scanned folder.
+- Docker data, iPhone backups, Downloads, and `.git` are shown with manual-cleanup guidance.
+- A random per-run token protects the API; the server only accepts requests from localhost.
