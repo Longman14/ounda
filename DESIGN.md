@@ -1,5 +1,5 @@
 ---
-name: SpaceScope
+name: Ounda
 description: A graphite-and-signal-lime interface for understanding local storage.
 colors:
   page: "#151914"
@@ -130,13 +130,13 @@ components:
     padding: "12px"
 ---
 
-# Design System: SpaceScope
+# Design System: Ounda
 
 ## Overview
 
 **Creative North Star: "The Private Storage Observatory"**
 
-SpaceScope should feel like a precise instrument for making a computer's storage legible: quiet graphite surfaces provide the working field, while signal lime marks the important path through a scan, a finding, or a next action. The visual voice is modern and product-focused, not a generic neon terminal; clarity and trust take precedence over spectacle.
+Ounda should feel like a precise instrument for making a computer's storage legible: quiet graphite surfaces provide the working field, while signal lime marks the important path through a scan, a finding, or a next action. The visual voice is modern and product-focused, not a generic neon terminal; clarity and trust take precedence over spectacle.
 
 The interface supports two related modes. The landing page persuades with a spacious headline and a clear local-privacy promise. Scan setup and results shift to a denser operating layout, where compact labels, aligned numbers, file-type artwork, and a persistent sidebar help people inspect data without losing context. Scanning is communicated with restrained orbital motion; the wait activity remains secondary to scan status.
 

@@ -14,7 +14,7 @@ const rounds = [
     prompt: 'What makes a duplicate worth removing?',
     options: ['The filenames look alike', 'The contents are verified identical', 'They are in different folders'],
     answer: 1,
-    note: 'SpaceScope compares file contents byte-for-byte, not just names.',
+    note: 'Ounda compares file contents byte-for-byte, not just names.',
   },
   {
     prompt: 'A large backup shows up. What’s the careful move?',

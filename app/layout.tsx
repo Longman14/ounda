@@ -3,7 +3,7 @@ import '@fontsource-variable/manrope';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'SpaceScope — understand your disk',
+  title: 'Ounda — understand your disk',
   description: 'Map local storage, find large files, and clean up with care.',
 };
 

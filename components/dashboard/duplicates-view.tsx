@@ -41,7 +41,7 @@ export function DuplicatesView({
         <div className="duplicate-empty-art"><CopyCheck size={26} /><span /><span /></div>
         <div className="duplicate-empty-copy">
           <h2>Find identical copies.</h2>
-          <p>SpaceScope checks files of 1 MB or larger, then verifies matches byte-for-byte. Similar names alone are never enough.</p>
+          <p>Ounda checks files of 1 MB or larger, then verifies matches byte-for-byte. Similar names alone are never enough.</p>
           <button type="button" className="button button-primary" onClick={onStart}><CopyCheck size={16} /> Find duplicates</button>
         </div>
         <div className="duplicate-empty-note"><ShieldCheck size={15} /> Nothing is selected or removed during this check.</div>

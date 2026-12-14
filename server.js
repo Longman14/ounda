@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * SpaceScope — find out what is eating your disk, then clear it.
+ * Ounda — find out what is eating your disk, then clear it.
  * Zero dependencies. Runs a local-only web dashboard (127.0.0.1) on your machine.
  *
  *   node server.js [--root <folder>] [--port 4577] [--no-open]
@@ -175,7 +175,7 @@ function guard(ctx, p) {
   if (!isInside(ctx.root, p)) return { ok: false, reason: 'Outside the scanned folder' };
   const g = normPath(p);
   if (keyOf(g) === keyOf(HOME) || isInside(g, HOME)) return { ok: false, reason: 'Protected: your home folder' };
-  if (isInside(p, APP_DIR) || keyOf(p) === keyOf(APP_DIR) || isInside(APP_DIR, p)) return { ok: false, reason: 'Protected: SpaceScope itself' };
+  if (isInside(p, APP_DIR) || keyOf(p) === keyOf(APP_DIR) || isInside(APP_DIR, p)) return { ok: false, reason: 'Protected: Ounda itself' };
   for (const b of BLOCKED) if (keyOf(g) === keyOf(b) || isInside(b, g)) return { ok: false, reason: 'Protected system or credentials location' };
   if (PROTECTED_EXACT.includes(keyOf(g))) return { ok: false, reason: 'Protected: delete items inside this folder instead of the folder itself' };
   return { ok: true };
@@ -657,7 +657,7 @@ async function serveStatic(urlPath, req, res) {
 
   if (!file) {
     if (decoded === '/' && !await exists(J(STATIC_DIR, 'index.html'))) {
-      return send(res, 503, 'SpaceScope frontend is not built yet. Run `npm run build`, then start the server again.', 'text/plain; charset=utf-8');
+      return send(res, 503, 'Ounda frontend is not built yet. Run `npm run build`, then start the server again.', 'text/plain; charset=utf-8');
     }
     return send(res, 404, 'Not found', 'text/plain; charset=utf-8');
   }
@@ -777,7 +777,7 @@ function listen(port, tries = 0) {
   server.listen(port, '127.0.0.1', () => {
     PORT = port;
     const url = `http://127.0.0.1:${port}/`;
-    console.log(`\n  SpaceScope is running at ${url}\n  (only reachable from this computer — press Ctrl+C to stop)\n`);
+    console.log(`\n  Ounda is running at ${url}\n  (only reachable from this computer — press Ctrl+C to stop)\n`);
     if (!arg('no-open', false)) openBrowser(url);
   });
 }

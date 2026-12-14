@@ -16,11 +16,11 @@ People who want to understand what is using space on their computer and safely r
 
 ## Product Purpose
 
-SpaceScope scans a chosen local folder or disk, explains where storage is going, and helps users decide what can be safely removed.
+Ounda scans a chosen local folder or disk, explains where storage is going, and helps users decide what can be safely removed.
 
 ## Positioning
 
-SpaceScope runs as a local web page on the user's computer; scan data is not uploaded.
+Ounda runs as a local web page on the user's computer; scan data is not uploaded.
 
 ## Operating Context
 
@@ -37,7 +37,7 @@ The user launches the Node.js server, opens its localhost page, chooses a folder
 
 ## Brand Commitments
 
-Keep the SpaceScope name and the factual local-only, no-upload promise.
+Use the Ounda name and keep the factual local-only, no-upload promise.
 
 ## Evidence on Hand
 

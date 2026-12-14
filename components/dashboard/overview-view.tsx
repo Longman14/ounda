@@ -153,7 +153,7 @@ export function OverviewView({
           <p>
             {summary.errors > 0
               ? `${formatCount(summary.errors)} item${summary.errors === 1 ? '' : 's'} could not be read. You may need to grant additional permissions and scan again.`
-              : `SpaceScope will not delete protected locations or anything outside the folder you scanned. ${disk && !wholeScan ? `This scan covers ${formatBytes(summary.bytes)} of ${formatBytes(disk.used)} used on the drive.` : 'Review every item before cleanup.'}`}
+              : `Ounda will not delete protected locations or anything outside the folder you scanned. ${disk && !wholeScan ? `This scan covers ${formatBytes(summary.bytes)} of ${formatBytes(disk.used)} used on the drive.` : 'Review every item before cleanup.'}`}
           </p>
         </div>
         <span className="coverage-mark"><ShieldCheck size={16} /> Protected</span>

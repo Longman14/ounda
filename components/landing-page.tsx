@@ -44,7 +44,7 @@ export function LandingPage() {
           <div className="privacy-chip"><ShieldCheck size={15} /> Your files stay yours</div>
           <h1>Find what’s<br />eating your disk.</h1>
           <p className="hero-lead">
-            Get a clear map of what’s taking up space, then decide what to clean up. SpaceScope
+            Get a clear map of what’s taking up space, then decide what to clean up. Ounda
             runs locally—your scan never leaves this computer.
           </p>
           <div className="hero-actions">

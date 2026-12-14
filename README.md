@@ -1,6 +1,6 @@
-# SpaceScope
+# Ounda
 
-Find what is using your disk, understand it, and choose what to clear. SpaceScope runs
+Find what is using your disk, understand it, and choose what to clear. Ounda runs
 as a local web app on `127.0.0.1`; scan results stay on your computer and are never uploaded.
 
 ## Run it
@@ -11,7 +11,7 @@ as a local web app on `127.0.0.1`; scan results stay on your computer and are ne
    npm install
    npm run build
    ```
-3. Start SpaceScope:
+3. Start Ounda:
    ```sh
    npm start
    ```

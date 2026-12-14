@@ -82,7 +82,7 @@ export function DashboardSidebar({
           <span className="scanned-root-copy"><small>SCANNED LOCATION</small><b title={summary.root}>{summary.root}</b></span>
         </div>
         <a className="sidebar-new-scan" href="/scan"><Plus size={16} /> New scan</a>
-        <div className="sidebar-help"><Sparkles size={14} /><span>Space, understood.</span><button type="button" title="SpaceScope local disk analyzer"><CircleHelp size={15} /></button></div>
+        <div className="sidebar-help"><Sparkles size={14} /><span>Space, understood.</span><button type="button" title="Ounda local disk analyzer"><CircleHelp size={15} /></button></div>
       </SidebarFooter>
     </Sidebar>
   );
