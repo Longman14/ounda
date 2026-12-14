@@ -19,6 +19,7 @@ as a local web app on `127.0.0.1`; scan results stay on your computer and are ne
 
 Options: `node server.js --root <folder>`, `--port 4577`, and `--no-open`.
 The existing Node.js server serves the built Next.js frontend and provides the local scan API.
+On the scan setup screen, use **Browse folders** to select a specific folder, or enter its path directly.
 
 For a complete picture of the whole disk:
 - macOS: give Terminal Full Disk Access (System Settings > Privacy & Security).

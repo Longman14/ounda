@@ -698,6 +698,27 @@ async function route(req, res) {
       diskAll: await diskStats(wholeDiskRoot()), preset: arg('root', null),
     });
   }
+  if (p === '/api/browse') {
+    const requested = url.searchParams.get('path') || HOME;
+    const root = path.resolve(requested.replace(/^~(?=$|[\\/])/, HOME));
+    let stat;
+    try { stat = await fsp.stat(root); } catch { throw httpErr(400, 'That folder does not exist'); }
+    if (!stat.isDirectory()) throw httpErr(400, 'That is not a folder');
+
+    let entries;
+    try { entries = await fsp.readdir(root, { withFileTypes: true }); }
+    catch (error) {
+      if (error.code === 'EACCES' || error.code === 'EPERM') throw httpErr(403, 'You do not have permission to browse this folder.');
+      throw httpErr(400, `Could not read this folder: ${error.message}`);
+    }
+
+    const parent = path.dirname(root);
+    const directories = entries
+      .filter((entry) => entry.isDirectory())
+      .sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: 'base' }))
+      .map((entry) => ({ name: entry.name, path: path.join(root, entry.name) }));
+    return send(res, 200, { path: root, parentPath: parent === root ? null : parent, directories });
+  }
   if (p === '/api/disk') {
     const q = url.searchParams.get('path') || HOME;
     return send(res, 200, { disk: await diskStats(q) });

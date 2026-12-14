@@ -15,6 +15,12 @@ export interface BootData {
   preset: string | null;
 }
 
+export interface FolderListing {
+  path: string;
+  parentPath: string | null;
+  directories: { name: string; path: string }[];
+}
+
 export type ScanState = 'idle' | 'scanning' | 'done' | 'cancelled' | 'error';
 
 export interface ScanStatus {
