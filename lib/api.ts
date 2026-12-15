@@ -1,5 +1,5 @@
 export async function api<T>(url: string, body?: unknown): Promise<T> {
-  const token = document.querySelector<HTMLMetaElement>('meta[name="ounda-token"]')?.content;
+  const token = document.querySelector<HTMLMetaElement>('meta[name="spacescope-token"]')?.content;
   if (!token || token === '__TOKEN__') {
     throw new Error('The local API token is missing. Open Ounda with `node server.js`.');
   }
