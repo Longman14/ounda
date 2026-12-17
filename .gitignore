@@ -5,3 +5,7 @@ out/
 
 DESIGN.md
 .impeccable/
+
+.env
+
+/release

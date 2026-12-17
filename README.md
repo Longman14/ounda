@@ -42,3 +42,28 @@ For a complete picture of the whole disk:
   system folders, `~/.ssh`, drive roots, and anything outside the scanned folder.
 - Docker data, iPhone backups, Downloads, and `.git` are shown with manual-cleanup guidance.
 - A random per-run token protects the API; the server only accepts requests from localhost.
+
+## Package for Windows
+
+1. Install Node.js 18.18 or later and run `npm install`.
+2. Run `npm run build` to generate the static frontend.
+3. Run `npm run electron` to launch the desktop app locally.
+4. Run `npm run dist:win` to build the Windows installer. It is written to `release/`.
+
+The desktop app starts its local API server on an available localhost port and closes it
+when the app exits. The Windows installer uses `build/icon.ico`.
+
+## Publish a GitHub release
+
+1. Create a GitHub repository for Ounda and replace `YOUR_GITHUB_USERNAME` and
+   `YOUR_REPOSITORY_NAME` in the `build.publish` section of `package.json`.
+2. Set the `GH_TOKEN` environment variable to a GitHub token that can create releases
+   in that repository. Do not commit the token.
+3. Update the version in `package.json` for each release, then run `npm run release:win`
+   on Windows. Electron Builder creates or publishes a GitHub release with the installer.
+4. Verify the release and its installer on GitHub, then share the release page with users.
+
+`release:win` publishes immediately, so use `npm run dist:win` to test the installer
+without uploading it. The installer is currently unsigned, so Windows may show a
+SmartScreen warning; code signing is recommended for public distribution. GitHub releases
+provide downloads, but in-app automatic updates are not wired up yet.

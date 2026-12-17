@@ -775,10 +775,10 @@ function listen(port, tries = 0) {
     else { console.error(e.message); process.exit(1); }
   });
   server.listen(port, '127.0.0.1', () => {
-    PORT = port;
-    const url = `http://127.0.0.1:${port}/`;
-    console.log(`\n  Ounda is running at ${url}\n  (only reachable from this computer — press Ctrl+C to stop)\n`);
-    if (!arg('no-open', false)) openBrowser(url);
+    PORT = server.address().port;
+    const actualUrl = `http://127.0.0.1:${PORT}/`;
+    console.log(`\n  Ounda is running at ${actualUrl}\n  (only reachable from this computer — press Ctrl+C to stop)\n`);
+    if (!arg('no-open', false)) openBrowser(actualUrl);
   });
 }
 
@@ -791,4 +791,5 @@ function openBrowser(url) {
   } catch { /* the URL is printed above */ }
 }
 
-listen(Number(arg('port', 4577)) || 4577);
+const requestedPort = Number(arg('port', 4577));
+listen(Number.isInteger(requestedPort) && requestedPort >= 0 && requestedPort <= 65535 ? requestedPort : 4577);

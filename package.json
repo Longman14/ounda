@@ -1,23 +1,67 @@
 {
   "name": "ounda",
   "version": "1.0.0",
+  "description": "A local disk usage analyzer and cleanup app.",
+  "author": "Damilola Hassan",
   "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Longman14/ounda"
+  },
+  "main": "electron/main.js",
   "scripts": {
     "build": "next build",
-    "start": "node server.js"
-  },
-  "dependencies": {
-    "@fontsource-variable/manrope": "^5.2.6",
-    "lucide-react": "^0.468.0",
-    "next": "15.5.29",
-    "react": "19.1.1",
-    "react-dom": "19.1.1"
+    "start": "node server.js",
+    "electron": "electron .",
+    "dist:win": "npm run build && electron-builder --win nsis",
+    "release:win": "npm run build && electron-builder --win nsis --publish always"
   },
   "devDependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
     "@types/node": "^22.10.2",
     "@types/react": "^19.0.2",
     "@types/react-dom": "^19.0.2",
+    "electron": "^39.0.0",
+    "electron-builder": "^26.18.0",
+    "electron-updater": "^6.8.11",
+    "lucide-react": "^0.468.0",
+    "next": "^15.5.29",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
     "typescript": "^5.7.2"
+  },
+  "build": {
+    "appId": "com.ounda.desktop",
+    "productName": "Ounda",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "out/**/*",
+      "server.js",
+      "electron/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "Longman14",
+        "repo": "ounda",
+        "releaseType": "release"
+      }
+    ]
   },
   "overrides": {
     "postcss": "8.5.34"
